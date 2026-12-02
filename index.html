@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bites | College Canteen</title>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">🍽️ Campus Bites</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart">My Cart 🛒</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO YOUR CAMPUS CANTEEN</p>
+
+            <h1>Good Food.<br>
+                Great Mood.</h1>
+
+            
+            <a href="#menu" class="hero-btn">Explore Menu →</a>
+        </div>
+
+    </section>
+
+
+    <!-- Food Menu Section -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p class="small-heading">FRESH & DELICIOUS</p>
+            <h2>Explore Our Menu</h2>
+            <p>Choose your favourite food and add it to your cart.</p>
+        </div>
+
+
+        <div class="food-container">
+
+            <!-- Food 1 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                     alt="Burger">
+
+                <div class="food-info">
+                    <h3>Classic Burger</h3>
+                    <p>Fresh, cheesy and delicious burger.</p>
+
+                    <div class="food-bottom">
+                        <span>₹80</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Classic Burger', 80)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Food 2 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+                     alt="Pizza">
+
+                <div class="food-info">
+                    <h3>Cheese Pizza</h3>
+                    <p>Hot pizza loaded with cheese.</p>
+
+                    <div class="food-bottom">
+                        <span>₹120</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Cheese Pizza', 120)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Food 3 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500"
+                     alt="Sandwich">
+
+                <div class="food-info">
+                    <h3>Veg Sandwich</h3>
+                    <p>Healthy and tasty vegetable sandwich.</p>
+
+                    <div class="food-bottom">
+                        <span>₹60</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Veg Sandwich', 60)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Food 4 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500"
+                     alt="Noodles">
+
+                <div class="food-info">
+                    <h3>Hakka Noodles</h3>
+                    <p>Spicy and flavourful noodles.</p>
+
+                    <div class="food-bottom">
+                        <span>₹70</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Hakka Noodles', 70)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Food 5 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500"
+                     alt="Chocolate Cake">
+
+                <div class="food-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Soft and delicious chocolate cake.</p>
+
+                    <div class="food-bottom">
+                        <span>₹50</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Chocolate Cake', 50)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Food 6 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500"
+                     alt="Cold Coffee">
+
+                <div class="food-info">
+                    <h3>Cold Coffee</h3>
+                    <p>Refreshing and creamy cold coffee.</p>
+
+                    <div class="food-bottom">
+                        <span>₹40</span>
+                        <button class="add-btn"
+                            onclick="addToCart('Cold Coffee', 40)">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Shopping Cart Section -->
+    <section class="cart-section" id="cart">
+
+        <div class="cart-box">
+
+            <div class="section-heading">
+                <p class="small-heading">YOUR SELECTION</p>
+                <h2>🛒 My Shopping Cart</h2>
+                <p>Check your selected items below.</p>
+            </div>
+
+            <div id="cart-items">
+
+                <div class="empty-cart">
+                    <h3>🛍️ Your cart is empty!</h3>
+                    <p>Add some delicious food to get started.</p>
+                </div>
+
+            </div>
+
+            <div class="bill-section">
+
+                <div class="bill-row">
+                    <span>Total Items:</span>
+                    <span id="item-count">0</span>
+                </div>
+
+                <div class="bill-row total-row">
+                    <span>Total Amount:</span>
+                    <span>₹<span id="total">0</span></span>
+                </div>
+
+                <button class="clear-btn" onclick="clearCart()">
+                    Clear Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Campus Bites</h3>
+
+        
+        <p class="copyright">
+            © 2026 Campus Bites | College Canteen Website
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,441 @@
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #faf9f3;
+    color: #26352b;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #183d2b;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5c76b;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 420px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 10%;
+
+    background:
+    linear-gradient(rgba(15, 40, 27, 0.78),
+                    rgba(15, 40, 27, 0.78)),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #f5c76b;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+
+    background-color: #f5c76b;
+    color: #183d2b;
+
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+
+/* FOOD MENU SECTION */
+
+.menu-section {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.small-heading {
+    color: #d58d36;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: #183d2b;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+}
+
+
+/* FOOD CARDS */
+
+.food-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+.food-card {
+    background-color: white;
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.food-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* FOOD PRICE AND BUTTON */
+
+.food-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food-bottom span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #183d2b;
+}
+
+.add-btn {
+    background-color: #1d633d;
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #f0b84d;
+    color: #183d2b;
+}
+
+
+/* CART SECTION */
+
+.cart-section {
+    padding: 60px 8%;
+    background-color: #f0f1e8;
+}
+
+.cart-box {
+    max-width: 750px;
+
+    margin: auto;
+
+    background-color: white;
+
+    padding: 35px;
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+
+/* EMPTY CART */
+
+.empty-cart {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+}
+
+.empty-cart h3 {
+    color: #183d2b;
+    margin-bottom: 10px;
+}
+
+
+/* CART ITEMS */
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 5px;
+
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item h4 {
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+.remove-btn {
+    background-color: #ffe6e3;
+    color: #d63c32;
+
+    border: none;
+    border-radius: 20px;
+
+    padding: 8px 13px;
+
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #d63c32;
+    color: white;
+}
+
+
+/* BILL SECTION */
+
+.bill-section {
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 2px dashed #ddd;
+}
+
+.bill-row {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.total-row {
+    color: #1d633d;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+
+/* CLEAR CART BUTTON */
+
+.clear-btn {
+    width: 100%;
+
+    background-color: #183d2b;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 14px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    background-color: #d63c32;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #183d2b;
+    color: white;
+
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    color: #d5dfd7;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 10px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 45px 8%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-section {
+        padding: 45px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .cart-section {
+        padding: 40px 5%;
+    }
+
+    .cart-box {
+        padding: 20px;
+    }
+
+}
